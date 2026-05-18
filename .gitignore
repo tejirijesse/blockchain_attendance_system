@@ -1,0 +1,7 @@
+# Build artifacts
+*.o
+attendance
+
+# Runtime artifacts (generated on first run)
+blockchain.dat
+attendance_key.pem
